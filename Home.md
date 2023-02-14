@@ -45,16 +45,16 @@ These caps are attached to the ends of the cap and body using standard off the s
 
 The next step was to make a ring that is slightly smaller diameter than the inside dimension of the conduit. This would create a friction fit for the top, when pressing it together with the base. The easiest way was to put a piece of ABS (which is much thicker walled than the conduit) in the lathe, an turn down a section until the end cap would fit snugly. 
 
-[!Enclosure: Turning the ABS ring](../pics/IMG_4667.JPG) 
+![Enclosure: Turning the ABS ring](../pics/IMG_4667.JPG) 
 
 Once the right diameter is achieved, cut off the end of the ABS making a ring which is then glued into the PVC conduit cap.
 
-[!Enclosure: Gluing the ABS into the PVC](../pics/IMG_4668.JPG)
+![Enclosure: Gluing the ABS into the PVC](../pics/IMG_4668.JPG)
 
 A light sanding, and a couple of coats of spray paint make a very finished looking enclosure.
 
-[!Enclosure: Finished](../pics/IMG_4681.JPG)
+![Enclosure: Finished](../pics/IMG_4681.JPG)
 
 I used simple zip-ties to attach the enclosure to the frame holding the garage door opener. Two wires from the relay contacts (COMMON, and NO (Normally Open)) connect to garage door opener screw terminals for the 'door switch', allowing the relay to mirror the behaviour of pressing the garage door open button. The 5V and INPUT terminals, are connected to a magnetic reed switch which was attached to the door and door frame. This allows the ESP-12 to detect when then door is fully closed.
 
-[!Enclodure:Installation](../pics/IMG_4685.JPG)
+![Enclosure:Installation](../pics/IMG_4685.JPG)
