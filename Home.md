@@ -19,7 +19,7 @@ Not the most elegant solution, but functional.
 
 <IMG ALT="V1: Esp8266-01 & Power Supply" SRC="https://github.com/LabRat3K/Durin/blob/master/pics/IMG_4684.JPG?raw=true" width=250>
 
-###Version 2.0
+### Version 2.0
 
 With the version 1.0 proof of concept operational, it was time to turn my attention to make an enclosure for the device. I wasn't happy about the two board solution, and started considering a custom PCB when I stumbled across a commercial ESP-12 based relay solution. These boards were selling for $7-$15 across the web, and seemed to match my needs. 
 
@@ -33,7 +33,7 @@ These boards have an integrate power supply (accepting 7-30v DC input), a relay,
 
 The enclosure was made using some thin walled plastic pipe/conduit. I cut three sections. The first being a little longer than the PCB, the second a short piece to act as a top, and the third roughly double the length of the tubes diameter. 
 
-<IMG ALT="Enclosure: Conduit pieces on the Bandsaw](https://github.com/LabRat3K/Durin/blob/master/pics/IMG_4660.JPG?raw=true" width=250>
+<IMG ALT="Enclosure: Conduit pieces on the Bandsaw" src="https://github.com/LabRat3K/Durin/blob/master/pics/IMG_4660.JPG?raw=true" width=250>
 
 The third piece was then sliced lengthwise, heated with a heat gun, and then clamped flat to cool, creating a flat sheet, from which the end caps (discs) were traced and cut. 
 
@@ -57,4 +57,4 @@ A light sanding, and a couple of coats of spray paint make a very finished looki
 
 I used simple zip-ties to attach the enclosure to the frame holding the garage door opener. Two wires from the relay contacts (COMMON, and NO (Normally Open)) connect to garage door opener screw terminals for the 'door switch', allowing the relay to mirror the behaviour of pressing the garage door open button. The 5V and INPUT terminals, are connected to a magnetic reed switch which was attached to the door and door frame. This allows the ESP-12 to detect when then door is fully closed.
 
-![Enclosure:Installation" SRC="https://github.com/LabRat3K/Durin/blob/master/pics/IMG_4685.JPG?raw=true" width=250>
+<IMG ALT="Enclosure:Installation" SRC="https://github.com/LabRat3K/Durin/blob/master/pics/IMG_4685.JPG?raw=true" width=250>
